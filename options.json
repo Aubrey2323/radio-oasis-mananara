@@ -1,0 +1,5 @@
+[
+  { "nom": "Radio Pop", "flux": "http://monserveur.com/pop.mp3" },
+  { "nom": "Radio Jazz", "flux": "http://monserveur.com/jazz.mp3" },
+  { "nom": "Radio Rock", "flux": "http://monserveur.com/rock.mp3" }
+]
